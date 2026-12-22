@@ -29,5 +29,5 @@ print(x.imag)
 
 
 ## Result
-<img width="714" height="186" alt="image" src="https://github.com/user-attachments/assets/cfe7aa85-6f09-40a9-96c6-6bf2f59e7fb6" />
+Thus the prgram has been successfully executed.
 
